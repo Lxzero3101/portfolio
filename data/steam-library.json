@@ -125,7 +125,7 @@
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431730/header.jpg",
     "playtimeMinutes": 176,
-    "lastPlayedAt": "2026-12-09T09:26:41.000Z"
+    "lastPlayedAt": "2027-01-01T15:02:51.000Z"
   },
   {
     "appid": 438100,
@@ -524,8 +524,8 @@
     "name": "Umamusume: Pretty Derby",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224770/header.jpg",
-    "playtimeMinutes": 170918,
-    "lastPlayedAt": "2026-12-31T20:30:21.000Z"
+    "playtimeMinutes": 171052,
+    "lastPlayedAt": "2027-01-01T21:01:54.000Z"
   },
   {
     "appid": 3241660,
@@ -566,5 +566,13 @@
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3655150/header.jpg",
     "playtimeMinutes": 350,
     "lastPlayedAt": "2026-09-08T01:26:10.000Z"
+  },
+  {
+    "appid": 4437450,
+    "name": "Nekopara Sekai Connect",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4437450/library_600x900.jpg",
+    "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4437450/header.jpg",
+    "playtimeMinutes": 22,
+    "lastPlayedAt": "2026-11-20T00:28:56.000Z"
   }
 ]
